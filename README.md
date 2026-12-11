@@ -1,3 +1,4 @@
+
 # Ex-2-MODE-CHARACTERISTICS-OF-REFLEX-KLYSTRON
 ## AIM:
 
@@ -70,5 +71,11 @@ After the completion of experiment, before leaving the bench switch off themains
 If the main supply failed in the middle of the experiment, come to 1st condition (i.e.)keep all the knobs in minimum positions and switch off main switches.
 
 Don’t increase the repeller voltage more than -70V (i.e.) it should be between -70V to 270V.
+##Tabulation:
+<img width="2160" height="1570" alt="597347455-9c50c40d-e57d-48af-aae2-b08bab4fe787" src="https://github.com/user-attachments/assets/b60a55c3-313c-42a1-b96b-2eefe905d1eb" />
+##Graph:
+<img width="1170" height="1600" alt="593922002-d42bb432-9174-41de-a3b2-d1e2efe1f7a1" src="https://github.com/user-attachments/assets/c7c62a40-8583-4e15-a246-e23d262bd8e5" />
+
 
 ## RESULT:
+Thus, the experiment confirms the reflex klystron’s suitability as a reliable, variable-frequency microwave source for laboratory applications.
